@@ -1,0 +1,19 @@
+# Fichiers compilés
+*.class
+
+# Logs
+*.log
+
+# Répertoires de build
+bin/
+build/
+out/
+target/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.DS_Store
+
+# Paramètres VS Code
+.vscode/

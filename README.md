@@ -18,7 +18,7 @@ cd src
 java Main
 ```
 
-## Exemple de sortie
+## Exemple de sortie (En remplacant les points par des zero(0) et des carrees par des un (1))
 
 ```
 Gen 0

@@ -1,18 +1,37 @@
-## Getting Started
+# Jeu de la Vie (5x5)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Prérequis
+- Java 17+ (ou toute version récente du JDK)
 
-## Folder Structure
+## Compilation & Exécution
 
-The workspace contains two folders by default, where:
+### 1. Compilation
+Depuis la racine du projet :
+```bash
+javac src/Main.java
+````
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+### 2. Exécution
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+```bash
+cd src
+java Main
+```
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Exemple de sortie
 
-## Dependency Management
+```
+Gen 0
+· · · · ·
+· · ■ · ·
+· · ■ · ·
+· · ■ · ·
+· · · · ·
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Gen 1
+· · · · ·
+· · · · ·
+· ■ ■ ■ ·
+· · · · ·
+· · · · ·
+```
